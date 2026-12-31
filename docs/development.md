@@ -167,7 +167,9 @@ address stays online and does not redirect.
 - Render: `CLIENT_ORIGIN` lists both addresses, separated by a comma:
   `https://fingrow-habit-tracker.vercel.app,https://fingrow.paulsonj.me`
 - The login token is kept in `localStorage`, so each address has its own session.
-- To undo: remove the DNS record, the domain in the Vercel project and the second origin.
+- To undo: first deploy the `vercel.app` address in `client/index.html` (canonical link and
+  `og:url`) and in the links of `README.md`. Then remove the DNS record, the domain in the
+  Vercel project and the second origin.
 
 ### Deployment verification checklist
 
