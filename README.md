@@ -4,7 +4,7 @@
 
 FinGrow is a personal finance, habit-building, and wealth-growth web application. It combines cash flow tracking, financial habits with streak mechanics, dedicated savings goals, and balance-sheet net worth management into a single, cohesive dashboard.
 
-[![Live Demo](https://img.shields.io/badge/Demo-Live%20App-emerald?style=flat-square&logo=vercel)](https://fingrow-habit-tracker.vercel.app/)
+[![Live Demo](https://img.shields.io/badge/Demo-Live%20App-emerald?style=flat-square&logo=vercel)](https://fingrow.paulsonj.me/)
 [![API Status](https://img.shields.io/badge/API-Render%20Live-blue?style=flat-square&logo=render)](https://financial-habit-tracker-4h06.onrender.com/)
 [![GitHub](https://img.shields.io/badge/Source-GitHub-darkviolet?style=flat-square&logo=github)](https://github.com/Paulson-2004/financial-habit-tracker)
 [![Tests Passing](https://img.shields.io/badge/Tests-474%2F474%20Passing-success?style=flat-square&logo=vitest)](docs/testing.md)
@@ -13,7 +13,7 @@ FinGrow is a personal finance, habit-building, and wealth-growth web application
 
 ## Live Demo
 
-* 🌐 **Frontend Application:** [https://fingrow-habit-tracker.vercel.app/](https://fingrow-habit-tracker.vercel.app/)
+* 🌐 **Frontend Application:** [https://fingrow.paulsonj.me/](https://fingrow.paulsonj.me/) (alternate: [fingrow-habit-tracker.vercel.app](https://fingrow-habit-tracker.vercel.app/))
 * ⚡ **Backend API Service:** [https://financial-habit-tracker-4h06.onrender.com/](https://financial-habit-tracker-4h06.onrender.com/)
 * 📦 **GitHub Repository:** [https://github.com/Paulson-2004/financial-habit-tracker](https://github.com/Paulson-2004/financial-habit-tracker)
 

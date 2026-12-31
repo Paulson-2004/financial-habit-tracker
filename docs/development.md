@@ -110,7 +110,8 @@ The backend needs no build step (plain Node.js); `npm start` runs it directly.
 Browser -> Vercel (static build) -> Render (Express API) -> hosted PostgreSQL (Neon).
 
 Live deployment URLs:
-- **Frontend (Vercel):** https://fingrow-habit-tracker.vercel.app/
+- **Frontend (Vercel):** https://fingrow.paulsonj.me/
+- **Frontend, alternate address:** https://fingrow-habit-tracker.vercel.app/ (same deployment, no redirect)
 - **Backend API (Render):** https://financial-habit-tracker-4h06.onrender.com/
 - **Repository:** https://github.com/Paulson-2004/financial-habit-tracker
 
@@ -155,6 +156,18 @@ categories (without this, the Transactions page has no categories to offer).
    start.
 3. Frontend, with `VITE_API_URL` pointed at the backend's real URL.
 4. Update the backend's `CLIENT_ORIGIN` to the real Vercel URL and redeploy.
+
+### Custom domain
+
+`fingrow.paulsonj.me` is a second address of the same Vercel project. The `vercel.app`
+address stays online and does not redirect.
+
+- Cloudflare DNS: one `CNAME` record `fingrow`, "DNS only", with the target that Vercel
+  shows for the project. Vercel issues the certificate.
+- Render: `CLIENT_ORIGIN` lists both addresses, separated by a comma:
+  `https://fingrow-habit-tracker.vercel.app,https://fingrow.paulsonj.me`
+- The login token is kept in `localStorage`, so each address has its own session.
+- To undo: remove the DNS record, the domain in the Vercel project and the second origin.
 
 ### Deployment verification checklist
 
